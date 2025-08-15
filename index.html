@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhiram | Web Developer & Digital Marketing</title>
+  <meta name="description" content="Abhiram's modern, responsive portfolio—Web Developer & Digital Marketing. Projects, testimonials, and contact form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nav-wrap">
+    <div class="container">
+      <nav>
+        <div class="logo" aria-label="Abhiram home">
+          <span class="logo-dot"></span>
+          <a href="#top">Abhiram</a>
+        </div>
+        <button class="menu-btn" aria-label="Open Menu" id="menuBtn">☰</button>
+        <div class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#brands">Brands</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero container" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="badge" data-animate>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+            <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          Web Developer • Digital Marketing
+        </span>
+        <h1 class="title" data-animate>Hi, I'm Abhiram — I build modern, fast web experiences and data‑driven campaigns.</h1>
+        <p class="subtitle" data-animate>
+          A results‑oriented developer with a knack for clean UI, performant JavaScript, and ROI‑focused digital marketing. I love shipping delightful products and helping brands grow with analytics‑backed strategies.
+        </p>
+        <div class="cta" data-animate>
+          <a class="btn primary" href="assets/Abhiram_Resume.pdf" download>
+            ⬇ Download Resume
+          </a>
+          <a class="btn ghost" href="#projects">View Projects</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden>
+        <div style="display:grid; gap:14px">
+          <div class="chip">Currently Open to Work</div>
+          <div class="grid" style="grid-template-columns:1fr 1fr; gap:14px">
+            <div class="card" style="padding:16px">
+              <strong>Frontend</strong>
+              <p class="subtitle" style="margin:6px 0 0">HTML • CSS • JS • Responsive</p>
+            </div>
+            <div class="card" style="padding:16px">
+              <strong>Marketing</strong>
+              <p class="subtitle" style="margin:6px 0 0">SEO • PPC • Content</p>
+            </div>
+            <div class="card" style="padding:16px">
+              <strong>Analytics</strong>
+              <p class="subtitle" style="margin:6px 0 0">Power BI • Excel • A/B</p>
+            </div>
+            <div class="card" style="padding:16px">
+              <strong>Collaboration</strong>
+              <p class="subtitle" style="margin:6px 0 0">Git • Agile • Docs</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>About Me</h2>
+        <p class="lead">Web Developer & Digital Marketing Enthusiast</p>
+      </div>
+      <div class="grid about">
+        <div class="card" data-animate>
+          <h3>Who I am</h3>
+          <p>
+            I'm Abhiram, a B.Tech Computer Engineering graduate passionate about building web apps and running growth experiments. I combine clean code with data‑driven marketing to craft products that are delightful and measurable.
+          </p>
+          <ul>
+            <li>Comfortable with HTML, CSS, JavaScript, and PHP</li>
+            <li>Experience with Power BI, Excel, and basic SEO/PPC workflows</li>
+            <li>Great communication and a get‑things‑done mindset</li>
+          </ul>
+        </div>
+        <div class="card" data-animate>
+          <h3>What I'm looking for</h3>
+          <p>
+            An entry‑level role where I can ship UI features, automate tasks, and collaborate with marketing to improve conversion and retention. If you’re hiring, let’s talk!
+          </p>
+          <div class="cta"><a class="btn primary" href="#contact">Contact Me</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Carousel -->
+  <section id="brands" class="brands">
+    <div class="container">
+      <div class="section-head">
+        <h2>Brands I've collaborated with</h2>
+        <p class="lead">(Student projects, internships & freelance)</p>
+      </div>
+      <div class="brand-rail" aria-label="Brand logos carousel">
+        <div class="brand-track" id="brandTrack">
+          <!-- Duplicate set for seamless loop -->
+          <img class="brand" src="https://dummyimage.com/180x42/eee/333&text=Acme" alt="Acme"/>
+          <img class="brand" src="https://dummyimage.com/140x42/eee/333&text=Nova" alt="Nova"/>
+          <img class="brand" src="https://dummyimage.com/160x42/eee/333&text=Byte+Labs" alt="Byte Labs"/>
+          <img class="brand" src="https://dummyimage.com/120x42/eee/333&text=Zen" alt="Zen"/>
+          <img class="brand" src="https://dummyimage.com/170x42/eee/333&text=Orbit" alt="Orbit"/>
+          <img class="brand" src="https://dummyimage.com/150x42/eee/333&text=Pulse" alt="Pulse"/>
+
+          <img class="brand" src="https://dummyimage.com/180x42/eee/333&text=Acme" alt="Acme"/>
+          <img class="brand" src="https://dummyimage.com/140x42/eee/333&text=Nova" alt="Nova"/>
+          <img class="brand" src="https://dummyimage.com/160x42/eee/333&text=Byte+Labs" alt="Byte Labs"/>
+          <img class="brand" src="https://dummyimage.com/120x42/eee/333&text=Zen" alt="Zen"/>
+          <img class="brand" src="https://dummyimage.com/170x42/eee/333&text=Orbit" alt="Orbit"/>
+          <img class="brand" src="https://dummyimage.com/150x42/eee/333&text=Pulse" alt="Pulse"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2>Featured Projects</h2>
+        <p class="lead">Built for learning and real‑world use</p>
+      </div>
+      <div class="grid projects">
+        <!-- Chatbot for Students -->
+        <article class="card" data-animate>
+          <span class="chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <path d="M4 12C4 7.582 7.582 4 12 4s8 3.582 8 8-3.582 8-8 8H6l-2 2v-2.5C3.418 19.5 2 15.866 2 12Z" stroke="currentColor" stroke-width="1.5"/>
+            </svg>
+            Chatbot for Students
+          </span>
+          <h3>Learning Assistant</h3>
+          <p>
+            A JavaScript chatbot that answers FAQs and stores conversation context in LocalStorage. Designed to help students with quick concepts, links, and reminders.
+          </p>
+          <div class="actions">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+            <a class="btn ghost" href="#" aria-label="View live demo (to be linked)">Live Demo</a>
+            <a class="btn ghost" href="#" aria-label="View source code (to be linked)">Source</a>
+          </div>
+        </article>
+
+        <!-- Attendance Management System -->
+        <article class="card" data-animate>
+          <span class="chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden>
+              <path d="M4 5h16M4 10h16M10 15h10M10 20h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            Attendance Management System
+          </span>
+          <h3>Admin & Student Dashboards</h3>
+          <p>
+            A front‑end prototype using LocalStorage with separate admin and student views, attendance charts, and smooth UI interactions.
+          </p>
+          <div class="actions">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+            <a class="btn ghost" href="#" aria-label="View live demo (to be linked)">Live Demo</a>
+            <a class="btn ghost" href="#" aria-label="View source code (to be linked)">Source</a>
+          </div>
+        </article>
+
+        
+        <article class="card" data-animate>
+          <span class="chip">Marketing</span>
+          <h3>Landing Page A/B Test</h3>
+          <p>Experimented with variations of CTA and hero copy to improve click‑through rate, measured with basic analytics events.</p>
+          <div class="actions">
+            <span class="tag">CRO</span>
+            <span class="tag">Analytics</span>
+            <a class="btn ghost" href="#" aria-label="Case study (to be linked)">Case Study</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <h2>Client Testimonials</h2>
+        <p class="lead">What collaborators say</p>
+      </div>
+      <div class="testi-wrap">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi" data-animate>
+            <div class="who">
+              <div class="avatar" aria-hidden>AK</div>
+              <div>
+                <strong>Arjun K.</strong>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </div>
+            </div>
+            <p>“Abhiram delivered a clean UI and set up basic analytics so we could actually see what worked. Great communicator and fast iterations.”</p>
+          </div>
+          <div class="testi" data-animate>
+            <div class="who">
+              <div class="avatar" aria-hidden>SR</div>
+              <div>
+                <strong>Sneha R.</strong>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </div>
+            </div>
+            <p>“Loved the attention to detail—responsive layouts, accessible components, and SEO hygiene out of the box.”</p>
+          </div>
+          <div class="testi" data-animate>
+            <div class="who">
+              <div class="avatar" aria-hidden>VM</div>
+              <div>
+                <strong>Vishakh M.</strong>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </div>
+            </div>
+            <p>“Our student help chatbot prototype was functional within days. Abhiram brought ideas and shipped quickly.”</p>
+          </div>
+        </div>
+        <div class="testi-controls" aria-label="Testimonials controls">
+          <button class="dot" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Contact Me</h2>
+        <p class="lead">Let's build something great together</p>
+      </div>
+      <form class="contact" onsubmit="handleSubmit(event)">
+        <div class="inline">
+          <div class="fld">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="fld">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="fld">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" placeholder="Project or role" />
+        </div>
+        <div class="fld">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea…" required></textarea>
+        </div>
+        <div class="cta">
+          <button class="btn primary" type="submit">Send Message</button>
+          <span id="formStatus" class="subtitle" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap">
+      <div>© <span id="year"></span> Abhiram. All rights reserved.</div>
+      <div style="display:flex; gap:12px">
+        <a href="#top" class="btn ghost" aria-label="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
